@@ -1,5 +1,5 @@
 # Skill-Booster-Task-2
-Hey all, This is the second task. No Kidding Just explore
+Hey all, This is the second task. No Kidding Just explore.
 
 
 

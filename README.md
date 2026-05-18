@@ -21,7 +21,3 @@ https://www.youtube.com/watch?v=Uq7UfDI0sDY
 ⚠️ The password is provided in the video. Make sure to watch carefully.
 
 This also helps you understand the mindset required to solve the challenges.
-
-
-
-The password is decode123
